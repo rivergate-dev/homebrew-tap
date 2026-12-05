@@ -1,28 +1,28 @@
 class Rivergate < Formula
   desc "Command line client for the Rivergate secrets management platform"
   homepage "https://rivergate.dev"
-  version "0.0.1"
+  version "0.0.2"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/rivergate-dev/rivergate-cli/releases/download/v0.0.1/rivergate_0.0.1_darwin_arm64.tar.gz"
-      sha256 "33639d7fdec483acfd3e73ae04539593d1e3ba28b7e1668182896010d14cbeaf"
+      url "https://github.com/rivergate-dev/rivergate-cli/releases/download/v0.0.2/rivergate_0.0.2_darwin_arm64.tar.gz"
+      sha256 "70b4748873db66d5891850fa04661be1bcd08aaaf9c798006df41e014b64b79f"
     end
     on_intel do
-      url "https://github.com/rivergate-dev/rivergate-cli/releases/download/v0.0.1/rivergate_0.0.1_darwin_amd64.tar.gz"
-      sha256 "50fd6a48cb699d2ea1eee9e6e24ca10e948d64c28532bceaea369c74f05cdc1b"
+      url "https://github.com/rivergate-dev/rivergate-cli/releases/download/v0.0.2/rivergate_0.0.2_darwin_amd64.tar.gz"
+      sha256 "8c1908d4c1eb025f72bb245969a0aaf07a52979b01234bc045bc3a803514185e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rivergate-dev/rivergate-cli/releases/download/v0.0.1/rivergate_0.0.1_linux_arm64.tar.gz"
-      sha256 "74c6ea95f607262e44643c3837888ee6796c4f173d65103badfa7ffe35230357"
+      url "https://github.com/rivergate-dev/rivergate-cli/releases/download/v0.0.2/rivergate_0.0.2_linux_arm64.tar.gz"
+      sha256 "ef8ee98e48e0f53b15d44ed011129a60edc07069aa28ac29b05244fc91e026db"
     end
     on_intel do
-      url "https://github.com/rivergate-dev/rivergate-cli/releases/download/v0.0.1/rivergate_0.0.1_linux_amd64.tar.gz"
-      sha256 "92ffe2996ed69a3e022d28760e6907c8d8cd09ffbe31276f86df80e6c67ce039"
+      url "https://github.com/rivergate-dev/rivergate-cli/releases/download/v0.0.2/rivergate_0.0.2_linux_amd64.tar.gz"
+      sha256 "57d88ade760903d81c3d3b102742b4c5ebac39ec9238d5b87e8b46522071d6ea"
     end
   end
 
